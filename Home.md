@@ -1,9 +1,9 @@
 # Project Status as of 7 October 2021
 
-<h5> Thu 7/10 [To do] </h5> <br/>
+<h5> Thu 7/10 [Completed] </h5> <br/>
 - BE: Accept offer functionality <br/>
 - FE: Image upload and revised task creation <br/>
-Thu 14/10 [To do]  <br/>
+<h3> Thu 14/10 [To do] </h3>  <br/>
 - BE: Email functionality - e.g. on offer acceptance <br/>
 - FE: View all open tasks and select single task (dashboard) <br/>
 Thu 21/10 [To do]  <br/>
