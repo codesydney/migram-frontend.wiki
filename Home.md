@@ -3,23 +3,30 @@
 Thu 7/10 - Completed
 - BE: Accept offer functionality 
 - FE: Image upload and revised task creation
+<br/>
 Thu 14/10 - To Do
 - BE: Email functionality - e.g. on offer acceptance
 - FE: View all open tasks and select single task (dashboard)
+<br/>
 Thu 21/10 - To Do
 - BE: Release payment
 - FE: Functionality for customers to accept an offer
+<br/>
 Thu 28/11 - To Do
 - BE: Hooks to update task status when payment has been received in provider's bank account
 - FE: Task management features, i.e. mark task as completed
+<br/>
 Thu 4/11 - To Do
 - BE: Hooks to send email notification hen payment has been received in provider's bank account
 - FE: Handle payment from the customer
 - Team: Internal testing and fixes: The team member start internal testing and reporting bugs or provide feedback. Devs start working on the fixes as and when they see issues logged in Github Issue board.
+<br/>
 Thu 11/11 - To Do
 - Internal testing and fixes
+<br/>
 Thu 18/11 - To Do
 - MVP Demo
+<br/>
 
 ![migram](https://user-images.githubusercontent.com/7553347/123510617-ed1b0280-d6bf-11eb-849d-fd5dd996ce3a.png)
 
