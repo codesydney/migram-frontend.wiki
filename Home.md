@@ -1,6 +1,6 @@
 # Project Status as of 7 October 2021
 
-Thu 7/10 [To do]  <br/>
+<h5> Thu 7/10 [To do] <h5> <br/>
 - BE: Accept offer functionality <br/>
 - FE: Image upload and revised task creation <br/>
 Thu 14/10 [To do]  <br/>
