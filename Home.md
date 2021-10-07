@@ -1,16 +1,25 @@
-# Project Status as of 30 September 2021
-| Epic | Backend | Frontend | UX | UI |Interactive Design| Beta Release Readiness |
-|:--|:--|:--|:--|:--|:--|:--|
-| Epic 1 Customer Sign up/Sign in | 100% | 100% | 50% | 0% | 0% | 100% |
-| Epic 2 Service Provider Sign up/Sign in | 100% | 100% | 50% | 0% | 0% | 100% | 
-| Epic 3 Customer Job Posting | 100% | 100% | 25% | 0% | 0% | 100% |   
-| Epic 4 Service Provider Quotation/Bidding | 100% | 100% | 0% | 0% | 0% | 100% |   
-| Epic 5 Customer Details Discussions/Job Acceptance/Cancellation | NA | NA | NA | NA | NA | NA |   
-| Epic 6 Service Provider Detailed Conversation/Job Acceptance/Cancellation | NA | NA | NA | NA | NA | NA |   
-| Epic 7 Customer Payment | 0% | 0% | 0% | 0% | 0% | 0% |     
-| Epic 8 Service Provider Detailed Conversation/Job Acceptance | 0% | 0% | 0% | 0% | 0% | 0% |     
-| Epic 9 Customer Job Completion/Cancellation/Feedback | 0% | 0% | 0% | 0% | 0% | 0% |     
-| Epic 10 Service Provider Confirmation of Completion/Cancellation/Feedback | 0% | 0% | 0% | 0% | 0% | 0% |     
+# Project Status as of 7 October 2021
+
+Thu 7/10 - Completed
+- BE: Accept offer functionality 
+- FE: Image upload and revised task creation
+Thu 14/10 - To Do
+- BE: Email functionality - e.g. on offer acceptance
+- FE: View all open tasks and select single task (dashboard)
+Thu 21/10 - To Do
+- BE: Release payment
+- FE: Functionality for customers to accept an offer
+Thu 28/11 - To Do
+- BE: Hooks to update task status when payment has been received in provider's bank account
+- FE: Task management features, i.e. mark task as completed
+Thu 4/11 - To Do
+- BE: Hooks to send email notification hen payment has been received in provider's bank account
+- FE: Handle payment from the customer
+- Team: Internal testing and fixes: The team member start internal testing and reporting bugs or provide feedback. Devs start working on the fixes as and when they see issues logged in Github Issue board.
+Thu 11/11 - To Do
+- Internal testing and fixes
+Thu 18/11 - To Do
+- MVP Demo
 
 ![migram](https://user-images.githubusercontent.com/7553347/123510617-ed1b0280-d6bf-11eb-849d-fd5dd996ce3a.png)
 
