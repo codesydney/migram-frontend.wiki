@@ -1,24 +1,24 @@
 # Project Status as of 7 October 2021
 
-<h5> Thu 7/10 [Completed] </h5> <br/>
+<h5> Thu 7/10 [Completed] </h5>
 - BE: Accept offer functionality <br/>
 - FE: Image upload and revised task creation <br/>
-<h5> Thu 14/10 [To do] </h5>  <br/>
+<h5> Thu 14/10 [To do] </h5>
 - BE: Email functionality - e.g. on offer acceptance <br/>
 - FE: View all open tasks and select single task (dashboard) <br/>
-<h5> Thu 21/10 [To do] </h5> <br/>
+<h5> Thu 21/10 [To do] </h5>
 - BE: Release payment <br/>
 - FE: Functionality for customers to accept an offer <br/>
-<h5> Thu 28/11 [To do] </h5> <br/>
+<h5> Thu 28/11 [To do] </h5>
 - BE: Hooks to update task status when payment has been received in provider's bank account <br/>
 - FE: Task management features, i.e. mark task as completed <br/>
-<h5> Thu 4/11 [To do] </h5> <br/>
+<h5> Thu 4/11 [To do] </h5>
 - BE: Hooks to send email notification hen payment has been received in provider's bank account <br/>
 - FE: Handle payment from the customer <br/>
 - Team: Internal testing and fixes: The team member start internal testing and reporting bugs or provide feedback. Devs start working on the fixes as and when they see issues logged in Github Issue board. <br/>
-<h5> Thu 11/11 [To do]  </h5> <br/>
+<h5> Thu 11/11 [To do]  </h5>
 - Internal testing and fixes <br/>
-<h5> Thu 18/11 [To do]  </h5> <br/>
+<h5> Thu 18/11 [To do]  </h5>
 - MVP Demo <br/>
 
 <br/>
