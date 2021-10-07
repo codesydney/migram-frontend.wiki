@@ -3,22 +3,22 @@
 <h5> Thu 7/10 [Completed] </h5> <br/>
 - BE: Accept offer functionality <br/>
 - FE: Image upload and revised task creation <br/>
-<h3> Thu 14/10 [To do] </h3>  <br/>
+<h5> Thu 14/10 [To do] </h5>  <br/>
 - BE: Email functionality - e.g. on offer acceptance <br/>
 - FE: View all open tasks and select single task (dashboard) <br/>
-Thu 21/10 [To do]  <br/>
+<h5> Thu 21/10 [To do] </h5> <br/>
 - BE: Release payment <br/>
 - FE: Functionality for customers to accept an offer <br/>
-Thu 28/11 [To do]  <br/>
+<h5> Thu 28/11 [To do] </h5> <br/>
 - BE: Hooks to update task status when payment has been received in provider's bank account <br/>
 - FE: Task management features, i.e. mark task as completed <br/>
-Thu 4/11 [To do]  <br/>
+<h5> Thu 4/11 [To do] </h5> <br/>
 - BE: Hooks to send email notification hen payment has been received in provider's bank account <br/>
 - FE: Handle payment from the customer <br/>
 - Team: Internal testing and fixes: The team member start internal testing and reporting bugs or provide feedback. Devs start working on the fixes as and when they see issues logged in Github Issue board. <br/>
-Thu 11/11 [To do]  <br/>
+<h5> Thu 11/11 [To do]  </h5> <br/>
 - Internal testing and fixes <br/>
-Thu 18/11 [To do]  <br/>
+<h5> Thu 18/11 [To do]  </h5> <br/>
 - MVP Demo <br/>
 
 ![migram](https://user-images.githubusercontent.com/7553347/123510617-ed1b0280-d6bf-11eb-849d-fd5dd996ce3a.png)
