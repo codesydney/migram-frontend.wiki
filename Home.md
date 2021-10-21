@@ -6,7 +6,7 @@
 <h5> Thu 14/10 </h5>
 - BE: Email functionality - e.g. on offer acceptance  [Completed] <br/>
 - FE: View all open tasks and select single task (dashboard) [Completed] <br/>
-<h5> Thu 21/10 [To do] </h5>
+<h5> Thu 21/10 </h5>
 - BE: Release payment <br/>
 - FE: Functionality for customers to accept an offer <br/>
 <h5> Thu 28/10 [To do] </h5>
