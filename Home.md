@@ -1,4 +1,4 @@
-# Project Status as of 14 October 2021
+# Project Status as of 21 October 2021
 
 <h5> Thu 7/10 </h5>
 - BE: Accept offer functionality [Completed] <br/>
