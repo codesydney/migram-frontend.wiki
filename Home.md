@@ -7,10 +7,10 @@
 - BE: Email functionality - e.g. on offer acceptance  [Completed] <br/>
 - FE: View all open tasks and select single task (dashboard) [Completed] <br/>
 <h5> Thu 21/10 </h5>
-- BE: Release payment <br/>
-- FE: Functionality for customers to accept an offer <br/>
+- BE: Release payment [Completed] <br/>
+- FE: Functionality for customers to accept an offer [Ongoing] <br/>
 <h5> Thu 28/10 [To do] </h5>
-- BE: Hooks to update task status when payment has been received in provider's bank account <br/>
+- BE: Hooks to update task status when payment has been received in provider's bank account [Completed] <br/>
 - FE: Task management features, i.e. mark task as completed <br/>
 <h5> Thu 4/11 [To do] </h5>
 - BE: Hooks to send email notification hen payment has been received in provider's bank account <br/>
