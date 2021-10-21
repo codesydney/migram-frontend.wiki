@@ -9,17 +9,17 @@
 <h5> Thu 21/10 </h5>
 - BE: Release payment [Completed] <br/>
 - FE: Functionality for customers to accept an offer [Ongoing] <br/>
-<h5> Thu 28/10 [To do] </h5>
+<h5> Thu 28/10 </h5>
 - BE: Hooks to update task status when payment has been received in provider's bank account [Completed] <br/>
-- FE: Task management features, i.e. mark task as completed <br/>
-<h5> Thu 4/11 [To do] </h5>
-- BE: Hooks to send email notification hen payment has been received in provider's bank account <br/>
-- FE: Handle payment from the customer <br/>
-- Team: Internal testing and fixes: The team member start internal testing and reporting bugs or provide feedback. Devs start working on the fixes as and when they see issues logged in Github Issue board. <br/>
-<h5> Thu 11/11 [To do]  </h5>
-- Internal testing and fixes <br/>
-<h5> Thu 18/11 [To do]  </h5>
-- MVP Demo <br/>
+- FE: Task management features, i.e. mark task as completed [To Do] <br/>
+<h5> Thu 4/11 </h5>
+- BE: Hooks to send email notification hen payment has been received in provider's bank account [To Do] <br/>
+- FE: Handle payment from the customer [To Do] <br/>
+- Team: Internal testing and fixes: The team member start internal testing and reporting bugs or provide feedback. Devs start working on the fixes as and when they see issues logged in Github Issue board. [To Do] <br/>
+<h5> Thu 11/11 </h5>
+- Internal testing and fixes [To Do] <br/>
+<h5> Thu 18/11 </h5>
+- MVP Demo [To Do] <br/>
 
 <br/>
 <br/>
