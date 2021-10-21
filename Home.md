@@ -9,7 +9,7 @@
 <h5> Thu 21/10 [To do] </h5>
 - BE: Release payment <br/>
 - FE: Functionality for customers to accept an offer <br/>
-<h5> Thu 28/11 [To do] </h5>
+<h5> Thu 28/10 [To do] </h5>
 - BE: Hooks to update task status when payment has been received in provider's bank account <br/>
 - FE: Task management features, i.e. mark task as completed <br/>
 <h5> Thu 4/11 [To do] </h5>
