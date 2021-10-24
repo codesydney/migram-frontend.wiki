@@ -1,6 +1,6 @@
 # Project Status as of 21 October 2021
 
-###[Link to WIP (Work In Progress)](https://migram-frontend-ruby.vercel.app/)
+[Link to WIP (Work In Progress)](https://migram-frontend-ruby.vercel.app/)
 
 <h5> Thu 7/10 </h5>
 - BE: Accept offer functionality [Completed] <br/>
