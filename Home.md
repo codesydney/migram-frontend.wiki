@@ -1,6 +1,6 @@
 # Project Status as of 21 October 2021
 
-[Link to Live App](https://www.migram.com.au/)
+[Link to www.migram.com.au](https://www.migram.com.au/)
 
 <h5> Thu 7/10 </h5>
 - BE: Accept offer functionality [Completed] <br/>
