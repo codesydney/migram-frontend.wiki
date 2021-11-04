@@ -1,7 +1,5 @@
 # Project Status as of 4 November 2021
 
-[Link to www.migram.com.au](https://www.migram.com.au/)
-
 <h5> Thu 7/10 </h5>
 - [Completed] BE: Accept offer functionality <br/>
 - [Completed] FE: Image upload and revised task creation<br/>
