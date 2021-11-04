@@ -3,25 +3,24 @@
 [Link to www.migram.com.au](https://www.migram.com.au/)
 
 <h5> Thu 7/10 </h5>
-- BE: Accept offer functionality [Completed] <br/>
-- FE: Image upload and revised task creation [Completed] <br/>
+- [Completed] BE: Accept offer functionality <br/>
+- [Completed] FE: Image upload and revised task creation<br/>
 <h5> Thu 14/10 </h5>
-- BE: Email functionality - e.g. on offer acceptance  [Completed] <br/>
-- FE: View all open tasks and select single task (dashboard) [Completed] <br/>
+- [Completed] BE: Email functionality - e.g. on offer acceptance<br/>
+- [Completed] FE: View all open tasks and select single task (dashboard)<br/>
 <h5> Thu 21/10 </h5>
-- BE: Release payment [Completed] <br/>
-- FE: Functionality for customers to accept an offer [Completed] <br/>
+- [Completed] BE: Release payment [Completed] <br/>
+- [Completed] FE: Functionality for customers to accept an offer<br/>
 <h5> Thu 28/10 </h5>
-- BE: Hooks to update task status when payment has been received in provider's bank account [Completed] <br/>
-- FE: Task management features, i.e. mark task as completed [Completed] <br/>
+- [Completed] BE: Hooks to update task status when payment has been received in provider's bank account<br/>
+- [Completed] FE: Task management features, i.e. mark task as completed<br/>
 <h5> Thu 4/11 </h5>
-- BE: Hooks to send email notification hen payment has been received in provider's bank account [Completed] <br/>
-- FE: Handle payment from the customer [Completed] <br/>
-
-- Team: Internal testing and fixes: The team member start internal testing and reporting bugs or provide feedback. Devs start working on the fixes as and when they see issues logged in Github Issue board. [To Do] <br/>
+- [Completed] BE: Hooks to send email notification hen payment has been received in provider's bank account<br/>
+- [Completed] FE: Handle payment from the customer<br/>
 <h5> Thu 11/11 </h5>
 - Internal testing and fixes [To Do] <br/>
-<h5> Thu 18/11 </h5>
+- Team: Internal testing and fixes: The team member start internal testing and reporting bugs or provide feedback. Devs start working on the fixes as and when they see issues logged in Github Issue board. [To Do] <br/>
+<h5> Thu 2/12 </h5>
 - MVP Demo [To Do] <br/>
 
 <br/>
