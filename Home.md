@@ -18,10 +18,9 @@
 - [Completed] BE: Hooks to send email notification hen payment has been received in provider's bank account<br/>
 - [Completed] FE: Handle payment from the customer<br/>
 <h5> Thu 11/11 </h5>
-- Internal testing and fixes [To Do] <br/>
-- Team: Internal testing and fixes: The team member start internal testing and reporting bugs or provide feedback. Devs start working on the fixes as and when they see issues logged in Github Issue board. [To Do] <br/>
+- [Ongoing] Last few code tweaks and internal testing and fixes: The team member start internal testing and reporting bugs or provide feedback. Devs start working on the fixes as and when they see issues logged in Github Issue board. <br/>
 <h5> Thu 2/12 </h5>
-- MVP Demo [To Do] <br/>
+- [To Do] MVP Demo<br/>
 
 <br/>
 <br/>
