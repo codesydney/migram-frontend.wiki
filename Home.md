@@ -1,4 +1,4 @@
-# Project Status as of 28 October 2021
+# Project Status as of 4 November 2021
 
 [Link to www.migram.com.au](https://www.migram.com.au/)
 
@@ -10,13 +10,14 @@
 - FE: View all open tasks and select single task (dashboard) [Completed] <br/>
 <h5> Thu 21/10 </h5>
 - BE: Release payment [Completed] <br/>
-- FE: Functionality for customers to accept an offer [Ongoing] <br/>
+- FE: Functionality for customers to accept an offer [Completed] <br/>
 <h5> Thu 28/10 </h5>
 - BE: Hooks to update task status when payment has been received in provider's bank account [Completed] <br/>
-- FE: Task management features, i.e. mark task as completed [To Do] <br/>
+- FE: Task management features, i.e. mark task as completed [Completed] <br/>
 <h5> Thu 4/11 </h5>
-- BE: Hooks to send email notification hen payment has been received in provider's bank account [To Do] <br/>
-- FE: Handle payment from the customer [To Do] <br/>
+- BE: Hooks to send email notification hen payment has been received in provider's bank account [Completed] <br/>
+- FE: Handle payment from the customer [Completed] <br/>
+
 - Team: Internal testing and fixes: The team member start internal testing and reporting bugs or provide feedback. Devs start working on the fixes as and when they see issues logged in Github Issue board. [To Do] <br/>
 <h5> Thu 11/11 </h5>
 - Internal testing and fixes [To Do] <br/>
