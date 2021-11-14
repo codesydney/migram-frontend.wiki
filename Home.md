@@ -1,5 +1,20 @@
 # Project Status as of 11 November 2021
 
+# Summary of Beta Version Success Criteria
+
+* [CONDITIONAL] Beta Version Success Criteria 1 New tradie sign up
+* [PASS] Beta Version Success Criteria 2 Tradie sign in
+* [CONDITIONAL] Beta Version Success Criteria 3 Landing page after sign in
+* [CONDITIONAL] Beta Version Success Criteria 4 Accessing the menu after signing in
+* [FAIL] Beta Version Success Criteria 5 Create new customer
+* [PASS] Beta Version Success Criteria 6 View all customers
+* [PASS] Beta Version Success Criteria 7 Create new inventory
+* [PASS] Beta Version Success Criteria 8 View all inventories
+* [CONDITIONAL] Beta Version Success Criteria 9 Create new job
+* [PASS] Beta Version Success Criteria 10 View all jobs
+
+# Project Schedule
+
 <h5> Thu 7/10 </h5>
 - [Completed] BE: Accept offer functionality <br/>
 - [Completed] FE: Image upload and revised task creation<br/>
