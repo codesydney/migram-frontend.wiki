@@ -5,10 +5,13 @@
 * [READY FOR TESTING] Success Criteria 1 Customer sign up / sign in / profile update
 * [READY FOR TESTING] Success Criteria 2 Service provider sign up / sign in / profile update
 * [READY FOR TESTING] Success Criteria 3 Customer job posting 
-* [READY FOR TESTING] Success Criteria 4 Service provider offer
-* [READY FOR TESTING] Success Criteria 5 Customer and service provider email notifications
-* [READY FOR TESTING] Success Criteria 5 Customer and service provider email notifications
-
+* [READY FOR TESTING] Success Criteria 4 Service provider offers
+* [READY FOR TESTING] Success Criteria 5 Customer job discussion/acceptance/cancellation 
+* [READY FOR TESTING] Success Criteria 6 Job provider job discussion/acceptance/cancellation
+* [READY FOR TESTING] Success Criteria 7 Customer payment 
+* [READY FOR TESTING] Success Criteria 8 Service provider payment receipt
+* [READY FOR TESTING] Success Criteria 9 Customer job completion/cancellation/feedback
+* [READY FOR TESTING] Success Criteria 10 Service provider job completion/cancellation/feedback
 
 # Project Schedule
 
@@ -39,14 +42,3 @@
 
 ![migram](https://user-images.githubusercontent.com/7553347/123510617-ed1b0280-d6bf-11eb-849d-fd5dd996ce3a.png)
 
-## Actual Screenshots
-### Epic 1 Customer Sign up/Sign in|
-### Epic 2 Service Provider Sign up/Sign in
-### Epic 3 Customer Job Posting
-### Epic 4 Service Provider Quotation/Bidding
-### Epic 5 Customer Details Discussions/Job Acceptance/Cancellation
-### Epic 6 Service Provider Detailed Conversation/Job Acceptance/Cancellation
-### Epic 7 Customer Payment
-### Epic 8 Service Provider Detailed Conversation/Job Acceptance
-### Epic 9 Customer Job Completion/Cancellation/Feedback
-### Epic 10 Service Provider Confirmation of Completion/Cancellation/Feedback
