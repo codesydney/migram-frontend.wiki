@@ -6,7 +6,9 @@
 * [READY FOR TESTING] Success Criteria 2 Service provider sign up / sign in / profile update
 * [READY FOR TESTING] Success Criteria 3 Customer job posting 
 * [READY FOR TESTING] Success Criteria 4 Service provider offer
-* [READY FOR TESTING] Success Criteria 4 Service provider offer
+* [READY FOR TESTING] Success Criteria 5 Customer and service provider email notifications
+* [READY FOR TESTING] Success Criteria 5 Customer and service provider email notifications
+
 
 # Project Schedule
 
