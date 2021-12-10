@@ -1,17 +1,20 @@
-# Project Status as of 18 November 2021
+
+
+
+# Project Status as of 11 December 2021
 
 # Summary of Beta Version Success Criteria
 
-* [READY FOR TESTING] Success Criteria 1 Customer sign up / sign in / profile update
-* [READY FOR TESTING] Success Criteria 2 Service provider sign up / sign in / profile update
-* [READY FOR TESTING] Success Criteria 3 Customer job posting 
-* [READY FOR TESTING] Success Criteria 4 Service provider offers
-* [READY FOR TESTING] Success Criteria 5 Customer job discussion/acceptance/cancellation 
-* [READY FOR TESTING] Success Criteria 6 Job provider job discussion/acceptance/cancellation
-* [READY FOR TESTING] Success Criteria 7 Customer payment 
-* [READY FOR TESTING] Success Criteria 8 Service provider payment receipt
-* [READY FOR TESTING] Success Criteria 9 Customer job completion/cancellation/feedback
-* [READY FOR TESTING] Success Criteria 10 Service provider job completion/cancellation/feedback
+* [Ready for Demo] Success Criteria 1 Customer sign up / sign in / profile update
+* [Ready for Demo] Success Criteria 2 Service provider sign up / sign in / profile update
+* [Ready for Demo] Success Criteria 3 Customer job posting 
+* [Ready for Demo] Success Criteria 4 Service provider offers
+* [Ready for Demo] Success Criteria 5 Customer job discussion/acceptance/cancellation 
+* [Ready for Demo] Success Criteria 6 Job provider job discussion/acceptance/cancellation
+* [Ready for Demo] Success Criteria 7 Customer payment 
+* [Ready for Demo] Success Criteria 8 Service provider payment receipt
+* [Ready for Demo] Success Criteria 9 Customer job completion/cancellation/feedback
+* [Ready for Demo] Success Criteria 10 Service provider job completion/cancellation/feedback
 
 # Project Schedule
 
