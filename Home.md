@@ -15,13 +15,11 @@ One area to engage local community to help migrants of refugee background to int
 ## 5. Key Metrics
 
 ### Growth metrics
-* No. of Provider Signups
-* % Provider Signup to First Task conversion
 * No. of Customer Signups 
 * % Customer Signup to First Task conversion
- 
 
 ### Ongoing marketplace health metrics
+* # Tasks per provider (ensuring an even spread of tasks)
 * % Task assignment rate (% of tasks that get offers) 
 * % Task fulfillment rate (% of tasks requested that end up getting completed) 
 * % Customer Retention (% of customers that end up using Migram more than once) 
@@ -33,7 +31,7 @@ Unlike larger task marketplaces like Airtasker which has a provider service fee 
 This maximises provider earnings, while also incentivising customers to support the local migrant community, knowing every $ they put in goes straight to the providers. 
 
 ## 7. Unfair Advantage 
-Unlike other apps which are mostly self-served, migram will be a supervised app meaning there will be some sort of handholding by IMS to ensure the benefit of the app is realised.  
+Unlike other apps which are mostly self-served, Migram will be a supervised app meaning there will be some sort of handholding by IMS to ensure the benefit of the app is realised.  
 
 ## 8. Channels
 TBA with IMS 
