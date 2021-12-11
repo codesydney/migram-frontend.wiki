@@ -13,17 +13,19 @@ Many migrants of refugee background are having difficulty integrating to the soc
 One area to engage local community to help migrants refugee background to integrate to the society is by introducing a marketplace app. IMS perceives the benefit of the app is two-fold, to get migrants of refugee background get involved in the community more and at the same time giving them some source of livelihood.  
 
 ## 5. Key Metrics
-* Growth metrics
-> * # of Provider Signups
-> * % Provider Signup to First Task conversion
-> * # of Customer Signups 
-> * % Customer Signup to First Task conversion
+
+### Growth metrics
+* No. of Provider Signups
+* % Provider Signup to First Task conversion
+* No. of Customer Signups 
+* % Customer Signup to First Task conversion
  
-* Ongoing marketplace health metrics
-> * % Task assignment rate (% of tasks that get offers) 
-> * % Task fulfillment rate (% of tasks requested that end up getting completed) 
-> * % Customer Retention (% of customers that end up using Migram more than once) 
-> * % Provider Retention (% of providers that end up using Migram more than once) 
+
+### Ongoing marketplace health metrics
+* % Task assignment rate (% of tasks that get offers) 
+* % Task fulfillment rate (% of tasks requested that end up getting completed) 
+* % Customer Retention (% of customers that end up using Migram more than once) 
+* % Provider Retention (% of providers that end up using Migram more than once) 
 
 ## 6. Unique Value Proposition 
 Unlike larger task marketplaces like Airtasker which has a provider service fee of 10-20% [https://support.airtasker.com/hc/en-au/articles/200294499-What-is-the-service-fee-#%E2%80%9Cwhy%E2%80%9D](link here), Migram does not charge a service fee to providers. 
