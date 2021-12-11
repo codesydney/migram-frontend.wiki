@@ -33,12 +33,16 @@ Unlike larger task marketplaces like Airtasker which has a provider service fee 
 This maximises provider earnings, while also incentivising customers to support the local migrant community, knowing every $ they put in goes straight to the providers. 
 
 ## 7. Unfair Advantage 
+Unlike other apps which are mostly self-served, migram will be a supervised app meaning there will be some sort of handholding by IMS to ensure the benefit of the app is realised.  
 
 ## 8. Channels
+TBA with IMS 
 
 ## 9. Cost Structure 
+TBA with IMS 
 
 ## 10. Revenue Streams
+TBA with IMS 
 
 ## 11. What to expect during the hand over of the app from Code.Sydney to IMS
 
