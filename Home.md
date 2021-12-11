@@ -19,7 +19,7 @@ One area to engage local community to help migrants of refugee background to int
 * % Customer Signup to First Task conversion
 
 ### Ongoing marketplace health metrics
-* # Tasks per provider (ensuring an even spread of tasks)
+* No. of Tasks per provider (ensuring an even spread of tasks)
 * % Task assignment rate (% of tasks that get offers) 
 * % Task fulfillment rate (% of tasks requested that end up getting completed) 
 * % Customer Retention (% of customers that end up using Migram more than once) 
