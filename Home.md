@@ -1,13 +1,15 @@
 # Project MIGRAM (Migrant Marketplace)
 ## 1. Project Background
+IMS approached Code.Sydney around January of 2021 to consider building a marketplace app to help migrants of refugee background to get involved in the community by offering low-skilled work.  
 ## 2. Customer Segments
 ## 3. Problem (Any existing alternatives)
-
-
-
-
-
-
+## 4. Solution 
+## 5. Key Metrics
+## 6. Unique Value Proposition 
+## 7. Unfair Advantage 
+## 8. Channels
+## 9. Cost Structure 
+## 10. Revenue Streams
 
 # Project Status as of 11 December 2021
 
