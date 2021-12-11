@@ -24,6 +24,8 @@ One area to engage local community to help migrants refugee background to integr
 
 ## 10. Revenue Streams
 
+## 11. What to expect during the hand over of the app from Code.Sydney to IMS
+
 # Project Status as of 11 December 2021
 
 # Summary of Beta Version Success Criteria
