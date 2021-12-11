@@ -10,7 +10,7 @@ IMS approached Code.Sydney around January of 2021 to consider building a marketp
 Many migrants of refugee background are having difficulty integrating to the society. Apart from language barriers, the local community needs to be more embracing of them being part of the local community.  
 
 ## 4. Solution 
-One area to engage local community to help migrants refugee background to integrate to the society is by introducing a marketplace app. IMS perceives the benefit of the app is two-fold, to get migrants of refugee background get involved in the community more and at the same time giving them some source of livelihood.  
+One area to engage local community to help migrants of refugee background to integrate to the society is by introducing a marketplace app. IMS perceives the benefit of the app is two-fold, to get migrants of refugee background get involved in the community more and at the same time giving them some source of livelihood.  
 
 ## 5. Key Metrics
 
