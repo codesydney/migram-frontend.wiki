@@ -28,7 +28,7 @@ One area to engage local community to help migrants refugee background to integr
 * % Provider Retention (% of providers that end up using Migram more than once) 
 
 ## 6. Unique Value Proposition 
-Unlike larger task marketplaces like Airtasker which has a provider service fee of 10-20% [https://support.airtasker.com/hc/en-au/articles/200294499-What-is-the-service-fee-#%E2%80%9Cwhy%E2%80%9D](link here), Migram does not charge a service fee to providers. 
+Unlike larger task marketplaces like Airtasker which has a provider service fee of 10-20% ([link here](https://support.airtasker.com/hc/en-au/articles/200294499-What-is-the-service-fee)), Migram does not charge a service fee to providers. 
 
 This maximises provider earnings, while also incentivising customers to support the local migrant community, knowing every $ they put in goes straight to the providers. 
 
