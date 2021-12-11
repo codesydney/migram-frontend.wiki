@@ -3,9 +3,11 @@
 IMS approached Code.Sydney around January of 2021 to consider building a marketplace app to help migrants of refugee background to get involved in the local community by offering low-skilled work under the supervision of IMS.  
 
 ## 2. Customer Segments
-IMS approached Code.Sydney around January of 2021 to consider building a marketplace app to help migrants of refugee background to get involved in the local community by offering low-skilled work under the supervision of IMS.
+* Service Providers will be mainly migrants of refugee background. 
+* End customers will be the local community around Wollongong and surrounds. 
 
 ## 3. Problem (Any existing alternatives)
+IMS perceives the benefit of the app is two-fold, to get migrants of refugee background get involved in the community more and at the same time giving them some source of livelihood. 
 
 ## 4. Solution 
 
