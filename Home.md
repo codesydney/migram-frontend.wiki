@@ -42,6 +42,9 @@ This maximises provider earnings, while also incentivising customers to support 
 
 ## 11. What to expect during the hand over of the app from Code.Sydney to IMS
 
+<br/>
+<br/>
+
 # Project Status as of 11 December 2021
 
 # Summary of Beta Version Success Criteria
