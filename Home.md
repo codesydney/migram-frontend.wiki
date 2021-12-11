@@ -1,7 +1,7 @@
 # Project MIGRAM (Migrant Marketplace)
-# 1. Project Background
-# 2. Customer Segments
-# 3. Problem (Any existing alternatives)
+## 1. Project Background
+## 2. Customer Segments
+## 3. Problem (Any existing alternatives)
 
 
 
