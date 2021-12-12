@@ -52,7 +52,7 @@ TBA with IMS
 * Infrastructure is already set up (stripe/hosting/domain/etc)
 * Agreement of both parties to go live (i.e. soft launch) 
 * Stripe admin portal (provision of training by Code.Sydney) 
-* Exception handling (expected to be manually resolved by IMS)
+* Handling of customer issues, application issues. Ensure proper escalation channel/process is defined depending on the case type (either tech/process). Note: The team to confirm if additional feature is needed in the future.    
 
 ## 12. Production deployment (Soft launch)
 * Soft launch - Sanity testing
