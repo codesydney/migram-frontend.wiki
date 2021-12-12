@@ -34,12 +34,13 @@ This maximises provider earnings, while also incentivising customers to support 
 ## 7. Unfair Advantage 
 Unlike other apps which are mostly self-served, Migram will be a supervised app meaning there will be some sort of handholding by IMS to ensure the benefit of the app is realised.  
 
-## 8. Channels
-TBA with IMS 
+## 8. Marketing Channels
+* Local marketing (local community board, mail marketing, etc) 
+* Digital marketing (social media, etc)
 
 ## 9. Cost Structure 
-Frontend hosting fee - Vercel ($5)
-Backend hosting fee - Heroku ($8)
+Frontend hosting fee - Vercel ($5/month)
+Backend hosting fee - Heroku ($9/month)
 Cloudinary (Free tier)
 EmailJS (Free tier)
 
@@ -47,11 +48,10 @@ EmailJS (Free tier)
 TBA with IMS 
 
 ## 11. Pre-production deployment
-* Identify roles/responsibilities of IMS as well Code.Sydney support team   
-* Marketing initiatives (local community board, mail marketing, etc) 
+* Identify roles/responsibilities of IMS as well Code.Sydney support team in terms operations  
 * Infrastructure is already set up (stripe/hosting/domain/etc)
 * Agreement of both parties to go live (i.e. soft launch) 
-* Stripe admin portal (provision of training by Code.Sydney)
+* Stripe admin portal (provision of training by Code.Sydney) 
 * Exception handling (expected to be manually resolved by IMS)
 
 ## 12. Production deployment (Soft launch)
@@ -59,13 +59,14 @@ TBA with IMS
 * One week of internal testing in production to identify gaps
 
 ## 13. Production deployment (Actual launch)
+* Go Live (Standby support requirement?)
 
-
-## 12. Potential Next Steps 
-
-## 12. Questions to IMS 
- 
-
+## 14. Post Production Activities
+* After Go Live catch up (i.e. regular meeting schedule?)
+* Backend monitoring and potential reporting by Code.Sydney (Paolo is interested to take this onboard)
+* Support service requests handling
+* User interviews (feedback)
+* Future enhancements (app/processes)
 
 <br/>
 <br/>
