@@ -5,6 +5,7 @@ IMS approached Code.Sydney around January of 2021 to consider building a marketp
 ## 2. Customer Segments
 * Service Providers will be mainly migrants of refugee background. 
 * End customers will be the local community around Wollongong and surrounds. 
+* Estimated customer size for both segments?
 
 ## 3. Problem Statement
 Many migrants of refugee background are having difficulty integrating to the society. Apart from language barriers, the local community needs to be more embracing of them being part of the local community.  
@@ -37,12 +38,34 @@ Unlike other apps which are mostly self-served, Migram will be a supervised app 
 TBA with IMS 
 
 ## 9. Cost Structure 
-TBA with IMS 
+Frontend hosting fee - Vercel ($5)
+Backend hosting fee - Heroku ($8)
+Cloudinary (Free tier)
+EmailJS (Free tier)
 
 ## 10. Revenue Streams
 TBA with IMS 
 
-## 11. What to expect during the hand over of the app from Code.Sydney to IMS
+## 11. Pre-production deployment
+* Identify roles/responsibilities of IMS as well Code.Sydney support team   
+* Marketing initiatives (local community board, mail marketing, etc) 
+* Infrastructure is already set up (stripe/hosting/domain/etc)
+* Agreement of both parties to go live (i.e. soft launch) 
+* Stripe admin portal (provision of training by Code.Sydney)
+* Exception handling (expected to be manually resolved by IMS)
+
+## 12. Production deployment (Soft launch)
+* Soft launch - Sanity testing
+* One week of internal testing in production to identify gaps
+
+## 13. Production deployment (Actual launch)
+
+
+## 12. Potential Next Steps 
+
+## 12. Questions to IMS 
+ 
+
 
 <br/>
 <br/>
