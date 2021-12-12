@@ -71,7 +71,7 @@ TBA with IMS
 <br/>
 <br/>
 
-# Project Status as of 11 December 2021
+# Project Status as of 12 December 2021
 
 # Summary of Beta Version Success Criteria
 
