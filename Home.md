@@ -1,6 +1,6 @@
 # Project MIGRAM (Migrant Marketplace)
 ## 1. Project Background
-IMS approached Code.Sydney around January of 2021 to consider building a marketplace app to help migrants of refugee background to get involved in the local community by offering low-skilled work under the supervision of IMS.  
+IMS approached Code.Sydney early 2021 to consider building a marketplace app to help migrants of refugee background to get involved in the local community by offering low-skilled work under the supervision of IMS.  
 
 ## 2. Customer Segments
 * Service Providers will be mainly migrants of refugee background. 
