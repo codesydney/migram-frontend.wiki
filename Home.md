@@ -85,7 +85,7 @@ TBA with IMS
 * [Ready for Demo] Success Criteria 9 Customer job completion/cancellation/feedback
 * [Ready for Demo] Success Criteria 10 Service provider job completion/cancellation/feedback
 
-# C. Project Schedule
+# Project Schedule
 
 <h5> Thu 7/10 </h5>
 - [Completed] BE: Accept offer functionality <br/>
