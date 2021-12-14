@@ -1,5 +1,5 @@
 # Project MIGRAM (Migrant Marketplace)
-# Lean Canvas
+# A. Lean Canvas
 ## 1. Project Background
 IMS approached Code.Sydney early 2021 to consider building a marketplace app to help migrants of refugee background to get involved in the local community by offering low-skilled work under the supervision of IMS.  
 
@@ -72,7 +72,7 @@ TBA with IMS
 <br/>
 <br/>
 
-# Project Status as of 12 December 2021
+# B. Project Status as of 12 December 2021
 
 # Summary of Beta Version Success Criteria
 
@@ -87,7 +87,7 @@ TBA with IMS
 * [Ready for Demo] Success Criteria 9 Customer job completion/cancellation/feedback
 * [Ready for Demo] Success Criteria 10 Service provider job completion/cancellation/feedback
 
-# Project Schedule
+# C. Project Schedule
 
 <h5> Thu 7/10 </h5>
 - [Completed] BE: Accept offer functionality <br/>
