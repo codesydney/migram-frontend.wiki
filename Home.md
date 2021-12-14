@@ -70,8 +70,6 @@ TBA with IMS
 * Future enhancements (app/processes)
 
 <br/>
-<br/>
-
 # B. Project Status as of 12 December 2021
 
 # Summary of Beta Version Success Criteria
